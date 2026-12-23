@@ -1,3 +1,6 @@
+
+-- Update the file path below according to your system.
+
 -- creating table for the dataset
 
 CREATE Table raw_retail(
