@@ -21,3 +21,8 @@ In this repo i'm using kaggle's tata online retail dataset to analyze data with 
 | Missing CustomerID | 135,080 | 24.9% |
 
 - Share Percentage = Rows / Total Rows * 100
+
+## Cleaning Decisions
+| Issue | Cleaning Approach | Rows with Issue | Rows Fixed | Remaining  |
+|---|---|---|---|---|
+| Missing Description | Backfilled missing descriptions using consistent product description from matching StockCodes | 1,454 | 1330 | 124 |
