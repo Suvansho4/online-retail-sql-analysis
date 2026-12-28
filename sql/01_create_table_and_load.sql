@@ -21,3 +21,6 @@ INTO table raw_retail
 CHARACTER SET latin1
 FIELDS TERMINATED by ',' ENCLOSED by '"'
 IGNORE 1 LINES;
+
+-- putting index on StockCode
+ALTER Table raw_retail ADD INDEX idx_stockcode (StockCode(20));
