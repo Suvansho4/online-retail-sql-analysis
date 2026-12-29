@@ -25,4 +25,5 @@ In this repo i'm using kaggle's tata online retail dataset to analyze data with 
 ## Cleaning Decisions
 | Issue | Cleaning Approach | Rows with Issue | Rows Fixed | Remaining  |
 |---|---|---|---|---|
-| Missing Description | Backfilled missing descriptions using consistent product description from matching StockCodes | 1,454 | 1330 | 124 |
+| Missing Description | Backfilled using the most frequent uppercase description for each StockCode | 1,454 | 1330 | 124 |
+| Backfilling remaining 124 Missing Description | Backfilled using the most frequent lowercase description for remaining StockCode | 124 | 13 | 111 |
